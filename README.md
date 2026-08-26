@@ -17,7 +17,7 @@ Aplicativo de estudos feito em aulas do SENAI no curso Técnico em Desenvolvimen
 ## Screenshot
 |Tema claro|Tema escuro|
 |-|-|
-|![Tela com tema claro](./assets/screeenshots/splash.png)|![Tela com tema escuro](./assets/screeenshots/splash2.png)|
+|![Tela com tema claro](./assets/screenshort/splash.png)|![Tela com tema escuro](./assets/screenshort/splash02.png)|
 |![Tela com tema claro](./assets/screenshort/dados.png)|![Tela com tema escuro](./assets/screenshort/dados%20(2).png)|
 |![Tela com tema claro](./assets/screenshort/cadastro.png)|![Tela com tema escuro](./assets/screenshort/cadastro%20(2).png)|
 
